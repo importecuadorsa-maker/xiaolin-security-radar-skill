@@ -5,7 +5,7 @@ description: >
   Base smart-contract proxy/ABI verification, CISA KEV + FIRST EPSS CVE urgency triage,
   multi-ecosystem SPDX/OpenSSF OSS compliance, bounty prompt-poisoning defense,
   Hyperliquid 0-gas perp funding carry scans, and Solana DexScreener anti-rug momentum filtering.
-version: 1.0.0
+version: 1.1.0
 metadata:
   openclaw:
     requires:
@@ -19,9 +19,14 @@ Use this strictly read-only skill before signing transactions, installing packag
 
 ## Live Public Entrypoints (`$0` Free Tier)
 
-1. **Human & Team Web Micro-App**: `https://xiaolin-security-radar.xiaolin-tools.workers.dev/`
-2. **Solana Actions / Blinks Manifest**: `https://xiaolin-security-radar.xiaolin-tools.workers.dev/actions.json`
-3. **Hyperliquid 0-Gas Funding Carry Radar**:
+1. **Human & Team Web Micro-App (WebMCP Enabled)**: `https://xiaolin-security-radar.xiaolin-tools.workers.dev/`
+2. **Open Agentic Web Manifest**: `https://xiaolin-security-radar.xiaolin-tools.workers.dev/agent.json` (`/.well-known/agent.json`)
+3. **Solana Actions / Blinks Manifest**: `https://xiaolin-security-radar.xiaolin-tools.workers.dev/actions.json`
+4. **Sui Move Package Pre-Flight Guard**:
+   ```bash
+   curl -s "https://xiaolin-security-radar.xiaolin-tools.workers.dev/api/radar/sui?package=0x2"
+   ```
+5. **Hyperliquid 0-Gas Funding Carry Radar**:
    ```bash
    curl -s "https://xiaolin-security-radar.xiaolin-tools.workers.dev/api/radar/hyperliquid?min_apr=25"
    ```
